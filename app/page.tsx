@@ -18,7 +18,7 @@ export default function Home() {
           </h1>
           <p className="text-lg md:text-xl text-gray-700">
             The smartest shopper in town – loves discounts more than samosas!
-            Knows every **offer**, **hack**, and **coupon** that saves a rupee.
+            Knows every offer, hack, and coupon that saves a rupee.
           </p>
           <p className="text-md text-gray-600">
             Whether it’s finding the cheapest deal online or avoiding
